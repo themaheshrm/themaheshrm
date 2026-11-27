@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <i>I write backends, train models, and occasionally argue with a state machine. The state machine is usually right.</i>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/mahesh-r-madiwalar-9a468b345"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/themaheshrm"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="mailto:maheshrmadiwalar@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -21,6 +25,17 @@ I'm an engineering student at Dr. Ambedkar Institute of Technology, Bengaluru (B
 My work sits where backend engineering meets applied AI: REST APIs with explicit state machines and layered services, data pipelines with leakage-safe feature engineering, and LLM-powered tools that run locally through Ollama or in the cloud through Gemini. I care about systems that are correct first, explainable second and fast third, and I like documenting the design decisions behind them.
 
 Outside my own projects, I'm the Organizer of Google Developer Group on Campus at Dr. AIT, where I previously co-led the DSA track.
+
+```ts
+const mahesh = {
+  location:   "Bengaluru, India",
+  role:       "Organizer, GDG on Campus Dr. AIT",
+  buildsWith: ["Node.js", "FastAPI", "React", "PyTorch", "Ollama"],
+  thinksIn:   ["APIs", "state machines", "feature vectors"],
+  currently:  "making LLMs faster on hardware that would rather they didn't",
+  funFact:    "has written more README files than some people have read",
+};
+```
 
 <br/>
 
@@ -243,3 +258,9 @@ Outside my own projects, I'm the Organizer of Google Developer Group on Campus a
 </p>
 
 <p>Happy to talk about backend systems, full stack products and applied AI.</p>
+
+<br/>
+
+<p align="center">
+  <sub>Thanks for scrolling this far. The commit history is where the real story is.</sub>
+</p>
