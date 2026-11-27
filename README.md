@@ -4,6 +4,8 @@
   Backend &amp; Full Stack Engineer &nbsp;&middot;&nbsp; AI/ML &amp; Generative AI Builder
   <br/>
   Organizer @ GDG on Campus Dr. AIT
+  <br/>
+  Proudly Indian 🇮🇳 &nbsp;&middot;&nbsp; Bengaluru
 </p>
 
 <p align="center">
@@ -29,6 +31,7 @@ Outside my own projects, I'm the Organizer of Google Developer Group on Campus a
 ```ts
 const mahesh = {
   location:   "Bengaluru, India",
+  proudly:    "Indian 🇮🇳",
   role:       "Organizer, GDG on Campus Dr. AIT",
   buildsWith: ["Node.js", "FastAPI", "React", "PyTorch", "Ollama"],
   thinksIn:   ["APIs", "state machines", "feature vectors"],
