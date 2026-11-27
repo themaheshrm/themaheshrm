@@ -3,7 +3,7 @@
 <p align="center">
   Backend &amp; Full Stack Engineer &nbsp;&middot;&nbsp; AI/ML &amp; Generative AI Builder
   <br/>
-  DSA Co-Lead @ GDG on Campus Dr. AIT &nbsp;&middot;&nbsp; Technical Lead @ E-Cell
+  Organizer @ GDG on Campus Dr. AIT
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@ I'm an engineering student at Dr. Ambedkar Institute of Technology, Bengaluru (B
 
 My work sits where backend engineering meets applied AI: REST APIs with explicit state machines and layered services, data pipelines with leakage-safe feature engineering, and LLM-powered tools that run locally through Ollama or in the cloud through Gemini. I care about systems that are correct first, explainable second and fast third, and I like documenting the design decisions behind them.
 
-Outside my own projects, I lead DSA sessions for the Google Developer Group on campus and handle the technical side of our Entrepreneurship Cell.
+Outside my own projects, I'm the Organizer of Google Developer Group on Campus at Dr. AIT, where I previously co-led the DSA track.
 
 <br/>
 
@@ -55,15 +55,10 @@ Outside my own projects, I lead DSA sessions for the Google Developer Group on c
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <b>DSA Co-Lead</b><br/>
+    <td valign="top">
+      <b>Organizer</b> &nbsp;<sub>Current</sub><br/>
       <sub>Google Developer Group on Campus, Dr. AIT</sub><br/><br/>
-      Co-lead the Data Structures &amp; Algorithms track for the campus developer community.
-    </td>
-    <td width="50%" valign="top">
-      <b>Technical Lead</b><br/>
-      <sub>E-Cell, Dr. AIT</sub><br/><br/>
-      Lead the technical work of the college Entrepreneurship Cell.
+      Organize the campus developer community. Previously DSA Co-Lead, running the Data Structures &amp; Algorithms track.
     </td>
   </tr>
 </table>
@@ -235,7 +230,7 @@ Outside my own projects, I lead DSA sessions for the Google Developer Group on c
 
 - Ship backend services that hold up under real users, not just demos
 - Contribute to open-source developer tooling, especially around AI safety in the software supply chain
-- Grow the DSA community on campus and help more students prepare for engineering roles
+- Grow the developer community on campus and help more students prepare for engineering roles
 
 <br/>
 
