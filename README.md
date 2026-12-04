@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <i>I write backends, train models, and occasionally argue with a state machine. The state machine is usually right.</i>
+  <i>I write backends, train models, and occasionally argue with a state machine.. The state machine is usually right.</i>
 </p>
 
 <p align="center">
