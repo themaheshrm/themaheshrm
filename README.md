@@ -11,7 +11,7 @@
   <a href="mailto:maheshrmadiwalar@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-I'm an Electronics and Communication student in Bengaluru who fell for software along the way. I enjoy backend work the most: figuring out how a system should behave, then making sure it still does when things go wrong. I'm also curious about AI, especially running models on ordinary hardware and using them to build tools people actually need. Away from my own projects, I help run the Google Developer Group at my college, and I like helping other students get started.
+I'm an Electronics and Communication student in Bengaluru who fell for software along the way. I enjoy backend work the most: figuring out how a system should behave, then making sure it still does when things go wrong. I'm also curious about AI, especially running models on ordinary hardware and using them to build tools people actually need. Away from my own projects, I help run the Google Developer Group at my college, and I like helping other peers get started.
 
 ## Featured Projects
 
