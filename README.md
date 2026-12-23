@@ -21,21 +21,21 @@
       <sub><b>Python · FastAPI · XGBoost · React</b></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>📦 <a href="https://github.com/themaheshrm/slopeCheck">Slopcheck Agent</a></h3>
-      <p>Flags fake, typosquatted and suspicious npm packages before you install them.</p>
-      <sub><b>TypeScript · Node.js · GitHub Actions</b></sub>
+      <h3>⚙️ <a href="https://github.com/themaheshrm/RaftForge">RaftForge</a></h3>
+      <p>A fault-tolerant key-value store on Raft consensus, written from scratch. <i>In progress.</i></p>
+      <sub><b>Go · gRPC · Distributed Systems</b></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚚 <a href="https://github.com/themaheshrm/carryMate">CarryMate</a></h3>
-      <p>Matches small parcels with travelers already making the same trip.</p>
-      <sub><b>Next.js · Express · MongoDB · Razorpay</b></sub>
+      <h3>🔍 <a href="https://github.com/themaheshrm/flakehunter-">FlakeHunter</a></h3>
+      <p>A platform for finding, diagnosing and fixing flaky tests, with proof for every fix. <i>Interactive demo.</i></p>
+      <sub><b>TypeScript · React · FastAPI · SonarQube</b></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🚦 <a href="https://github.com/themaheshrm/gridMind-">GridMind AI</a></h3>
-      <p>Smart traffic control for Bengaluru junctions, with emergency-vehicle detection.</p>
-      <sub><b>Python · FastAPI · YOLOv8 · SUMO</b></sub>
+      <h3>🔬 <a href="https://github.com/themaheshrm/vijnanalab_by_supra">Vijnana Lab</a></h3>
+      <p>Virtual science labs for school students, with an AI tutor. <i>Team project.</i></p>
+      <sub><b>React · TypeScript · Vite · Gemini API</b></sub>
     </td>
   </tr>
 </table>
@@ -44,7 +44,7 @@
 
 ## Skills
 
-- **Languages:** Java · Python · TypeScript · JavaScript · C++ · SQL
+- **Languages:** Java · Python · Go · TypeScript · JavaScript · C++ · SQL
 - **Web:** Node.js · Express · FastAPI · React · Next.js
 - **AI / ML:** PyTorch · scikit-learn · XGBoost · YOLOv8 · Ollama · Gemini API
 - **Data & DevOps:** MongoDB · PostgreSQL · Redis · Docker · AWS · GitHub Actions
