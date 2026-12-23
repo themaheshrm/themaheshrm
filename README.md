@@ -11,6 +11,8 @@
   <a href="mailto:maheshrmadiwalar@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
+I'm an Electronics and Communication student in Bengaluru who fell for software along the way. I enjoy backend work the most: figuring out how a system should behave, then making sure it still does when things go wrong. I'm also curious about AI, especially running models on ordinary hardware and using them to build tools people actually need. Away from my own projects, I help run the Google Developer Group at my college, and I like helping other students get started.
+
 ## Featured Projects
 
 <table>
@@ -48,3 +50,23 @@
 - **Web:** Node.js · Express · FastAPI · React · Next.js
 - **AI / ML:** PyTorch · scikit-learn · XGBoost · YOLOv8 · Ollama · Gemini API
 - **Data & DevOps:** MongoDB · PostgreSQL · Redis · Docker · AWS · GitHub Actions
+
+## GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=themaheshrm&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark&bg_color=0d1117" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=themaheshrm&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=default" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=themaheshrm&layout=compact&langs_count=8&hide_border=true&theme=github_dark&bg_color=0d1117" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=themaheshrm&layout=compact&langs_count=8&hide_border=true&theme=default" alt="Top languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=themaheshrm&hide_border=true&theme=github-dark-blue&background=0d1117" />
+    <img src="https://streak-stats.demolab.com/?user=themaheshrm&hide_border=true&theme=default" alt="Contribution streak" />
+  </picture>
+</p>
