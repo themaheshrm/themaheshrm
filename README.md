@@ -3,7 +3,7 @@
 <p align="center">
   <b>Backend &amp; Full Stack Engineer &nbsp;·&nbsp; AI/ML Builder</b>
   <br/>
-  ECE student at Dr. AIT &nbsp;·&nbsp; Organizer, GDG on Campus Dr. AIT &nbsp;·&nbsp; Bengaluru 🇮🇳
+  ECE student at VTU &nbsp;·&nbsp; Organizer, GDG on Campus Dr. AIT &nbsp;·&nbsp; Bengaluru 🇮🇳
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ community<br/>
 | **AI Agents** | [FlakeHunter](https://github.com/themaheshrm/flakehunter-), built for the WeMakeDevs NIGHTSHIFT hackathon |
 | **Code &amp; Supply-Chain Security** | [CodeGuard](https://github.com/themaheshrm/code_guard_miniproject) for AI-written, copied and insecure code; [Slopcheck](https://github.com/themaheshrm/slopeCheck) for fake npm packages |
 | **LLM Performance** | [QuantLens](https://github.com/themaheshrm/quantLens): benchmarks for quantization, batching and KV caching |
-| **Education** | B.E. in Electronics &amp; Communication, Dr. Ambedkar Institute of Technology, Bengaluru |
+| **Education** | B.E. in Electronics &amp; Communication, Visvesvaraya Technological University (VTU) |
 
 ## Featured Projects
 
