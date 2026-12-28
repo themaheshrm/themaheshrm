@@ -13,6 +13,13 @@
 
 I'm an Electronics and Communication student in Bengaluru who fell for software along the way. I enjoy backend work the most: figuring out how a system should behave, then making sure it still does when things go wrong. I'm also curious about AI, especially running models on ordinary hardware and using them to build tools people actually need. Away from my own projects, I help run the Google Developer Group at my college, and I like helping other students get started.
 
+## Open Source
+
+Two pull requests merged into Google's [Agent Development Kit for Go](https://github.com/google/adk-go):
+
+- [#3174](https://github.com/google/adk-go/pull/3174): fixed how `adkgo deploy` splits file paths on Windows
+- [#3193](https://github.com/google/adk-go/pull/3193): fixed a SQLite memory test to open its database correctly on Windows
+
 ## Featured Projects
 
 <table>
