@@ -13,12 +13,34 @@
 
 I'm an Electronics and Communication student in Bengaluru who fell for software along the way. I enjoy backend work the most: figuring out how a system should behave, then making sure it still does when things go wrong. I'm also curious about AI, especially running models on ordinary hardware and using them to build tools people actually need. Away from my own projects, I help run the Google Developer Group at my college, and I like helping other peers get started.
 
-## Open Source
+## Now
 
-Two pull requests merged into Google's [Agent Development Kit for Go](https://github.com/google/adk-go):
+open source<br/>
+└─ <b>Contributor to <a href="https://github.com/google/adk-go">Google's Agent Development Kit for Go</a></b><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ 2 pull requests merged, December 2026<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href="https://github.com/google/adk-go/pull/3174">#3174</a>: fixed how <code>adkgo deploy</code> splits file paths on Windows<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href="https://github.com/google/adk-go/pull/3193">#3193</a>: fixed a SQLite memory test on Windows<br/>
 
-- [#3174](https://github.com/google/adk-go/pull/3174): fixed how `adkgo deploy` splits file paths on Windows
-- [#3193](https://github.com/google/adk-go/pull/3193): fixed a SQLite memory test to open its database correctly on Windows
+building<br/>
+└─ <b><a href="https://github.com/themaheshrm/RaftForge">RaftForge</a></b>: a distributed key-value store in Go, with Raft written from scratch<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ leader election, log replication and crash-safe storage done<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ group commit took it from 368 to 4,128 commits/s<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ next up: snapshots<br/>
+
+community<br/>
+└─ <b>Organizer @ GDG on Campus Dr. AIT</b><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ previously DSA Co-Lead<br/>
+
+## Highlights
+
+| Highlight | Detail |
+|---|---|
+| **Google Open Source** | 2 merged PRs in [google/adk-go](https://github.com/google/adk-go): [#3174](https://github.com/google/adk-go/pull/3174), [#3193](https://github.com/google/adk-go/pull/3193) |
+| **Distributed Systems** | Raft consensus from the paper, no Raft libraries: [RaftForge](https://github.com/themaheshrm/RaftForge) |
+| **AI Agents** | [FlakeHunter](https://github.com/themaheshrm/flakehunter-), built for the WeMakeDevs NIGHTSHIFT hackathon |
+| **Code &amp; Supply-Chain Security** | [CodeGuard](https://github.com/themaheshrm/code_guard_miniproject) for AI-written, copied and insecure code; [Slopcheck](https://github.com/themaheshrm/slopeCheck) for fake npm packages |
+| **LLM Performance** | [QuantLens](https://github.com/themaheshrm/quantLens): benchmarks for quantization, batching and KV caching |
+| **Education** | B.E. in Electronics &amp; Communication, Dr. Ambedkar Institute of Technology, Bengaluru |
 
 ## Featured Projects
 
@@ -38,7 +60,7 @@ Two pull requests merged into Google's [Agent Development Kit for Go](https://gi
   <tr>
     <td width="50%" valign="top">
       <h3>🔍 <a href="https://github.com/themaheshrm/flakehunter-">FlakeHunter</a></h3>
-      <p>A platform for finding, diagnosing and fixing flaky tests, with proof for every fix. <i>Interactive demo.</i></p>
+      <p>AI agents that find, diagnose and fix flaky tests overnight, with proof for every fix.</p>
       <sub><b>TypeScript · React · FastAPI · SonarQube</b></sub>
     </td>
     <td width="50%" valign="top">
