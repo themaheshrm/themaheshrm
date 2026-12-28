@@ -51,13 +51,6 @@ Two pull requests merged into Google's [Agent Development Kit for Go](https://gi
 
 <p align="center"><a href="https://github.com/themaheshrm?tab=repositories"><b>See all projects →</b></a></p>
 
-## Skills
-
-- **Languages:** Java · Python · Go · TypeScript · JavaScript · C++ · SQL
-- **Web:** Node.js · Express · FastAPI · React · Next.js
-- **AI / ML:** PyTorch · scikit-learn · XGBoost · YOLOv8 · Ollama · Gemini API
-- **Data & DevOps:** MongoDB · PostgreSQL · Redis · Docker · AWS · GitHub Actions
-
 ## GitHub Stats
 
 <p align="center">
