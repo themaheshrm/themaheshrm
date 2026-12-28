@@ -22,6 +22,10 @@ open source<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;└─ <a href="https://github.com/google/adk-go/pull/3193">#3193</a>: fixed a SQLite memory test on Windows<br/>
 
 building<br/>
+└─ <b>pocket-serve</b>: an LLM inference engine for small GPUs, from scratch in PyTorch<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ studying whether quantization costs Kannada more than English<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ planned: KV cache, continuous batching, paged memory<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ just started<br/>
 └─ <b><a href="https://github.com/themaheshrm/RaftForge">RaftForge</a></b>: a distributed key-value store in Go, with Raft written from scratch<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;└─ leader election, log replication and crash-safe storage done<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;└─ group commit took it from 368 to 4,128 commits/s<br/>
