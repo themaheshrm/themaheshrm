@@ -17,9 +17,10 @@ I'm an Electronics and Communication student in Bengaluru who fell for software 
 
 open source<br/>
 └─ <b>Contributor to <a href="https://github.com/google/adk-go">Google's Agent Development Kit for Go</a></b><br/>
-&nbsp;&nbsp;&nbsp;&nbsp;└─ 2 pull requests merged, December 2026<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ 3 pull requests merged, December 2026<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;└─ <a href="https://github.com/google/adk-go/pull/3174">#3174</a>: fixed how <code>adkgo deploy</code> splits file paths on Windows<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;└─ <a href="https://github.com/google/adk-go/pull/3193">#3193</a>: fixed a SQLite memory test on Windows<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ <a href="https://github.com/google/adk-go/pull/3251">#3251</a>: fixed session database cleanup in tests on Windows<br/>
 
 building<br/>
 └─ <b>pocket-serve</b>: an LLM inference engine for small GPUs, from scratch in PyTorch<br/>
@@ -39,7 +40,7 @@ community<br/>
 
 | Highlight | Detail |
 |---|---|
-| **Google Open Source** | 2 merged PRs in [google/adk-go](https://github.com/google/adk-go): [#3174](https://github.com/google/adk-go/pull/3174), [#3193](https://github.com/google/adk-go/pull/3193) |
+| **Google Open Source** | 3 merged PRs in [google/adk-go](https://github.com/google/adk-go): [#3174](https://github.com/google/adk-go/pull/3174), [#3193](https://github.com/google/adk-go/pull/3193), [#3251](https://github.com/google/adk-go/pull/3251) |
 | **Distributed Systems** | Raft consensus from the paper, no Raft libraries: [RaftForge](https://github.com/themaheshrm/RaftForge) |
 | **AI Agents** | [FlakeHunter](https://github.com/themaheshrm/flakehunter-), built for the WeMakeDevs NIGHTSHIFT hackathon |
 | **Code &amp; Supply-Chain Security** | [CodeGuard](https://github.com/themaheshrm/code_guard_miniproject) for AI-written, copied and insecure code; [Slopcheck](https://github.com/themaheshrm/slopeCheck) for fake npm packages |
